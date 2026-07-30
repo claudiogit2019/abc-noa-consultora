@@ -1,0 +1,12 @@
+# Entorno virtual de Python
+venv/
+ENV/
+env/
+
+# Archivos de caché de Python
+__pycache__/
+*.py[cod]
+
+# Configuración del IDE / Sistema
+.vscode/
+.DS_Store
