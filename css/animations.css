@@ -1,0 +1,29 @@
+/* Fade and Reveal al Scroll */
+.reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Efecto Pulse para la llamada a la acción principal */
+.pulse-btn {
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(92, 184, 92, 0.7);
+    }
+    70% {
+        box-shadow: 0 0 0 15px rgba(92, 184, 92, 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(92, 184, 92, 0);
+    }
+}
+

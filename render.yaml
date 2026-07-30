@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: abc-noa-consultora
+    env: static
+    buildCommand: ""
+    staticPublishPath: ./
